@@ -13,7 +13,8 @@ const config = {
     timeout: 5000,
   },
   /* tests in parallel */
-  workers: 1,
+  workers: 10,
+  fullyparallel: true,
   /* Reporter to use. See https://playwright.dev/docs/test-reporters */
   reporter: 'html',
   /* Configure projects for major browsers */
